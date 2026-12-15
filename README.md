@@ -1,42 +1,54 @@
-  I'm Ujeneza Marie Grace 
+
+ 👋 Hi, I'm Ujeneza Marie Grace
 
  Frontend Web Developer | ICT Graduate
 
-Welcome to my GitHub profile
+Welcome to my GitHub profile!
 
-I'm a Bachelor of Business Information Communication Technology graduate with a passion for frontend web development, technology, and creating user-friendly digital solutions.
+I'm a Bachelor of Business Information Communication Technology graduate passionate about frontend web development, technology, and creating user-friendly digital solutions.
 
-I enjoy transforming ideas into responsive and interactive web applications while continuously learning and improving my technical skills.
+I enjoy transforming ideas into responsive and interactive web applications while continuously improving my technical skills.
 
- Technical Skills
+ 💻 Technical Skills
 
-Frontend: HTML5, CSS3, JavaScript, React.js
-Tools: Git, GitHub, VS Code, Vite
-Other Interests: UI/UX Design, Data Analytics, Artificial Intelligence
+- **Frontend:** HTML5, CSS3, JavaScript, React.js
+- **Tools:** Git, GitHub, VS Code, Vite
+- **Interests:** UI/UX Design, Data Analytics, Artificial Intelligence
 
- Featured Projects
+ 🚀 Featured Projects
 
-ShopBridge: Kitchen products marketplace built with React.
-Adaptive Learning – Maternal Health: Digital maternal health learning platform.
-Smart Tourism Rwanda: Digital tourism platform promoting Rwanda's tourism experiences.
-Personal Portfolio: A website showcasing my background, skills, and projects.
+ 1. ShopBridge
+A kitchen products marketplace built with React, focusing on user-friendly shopping experiences.
 
-  Education & Training
+ 2. Adaptive Learning – Maternal Health
+A digital learning platform focused on maternal health education.
 
- Bachelor of Business Information Communication Technology – Mount Kenya University.
- She Can Code Bootcamp.
+[View Live Project](https://adaptive-learning-maternal-health-c.vercel.app/)
 
- Currently Learning
+ 3. Smart Tourism Rwanda
+A digital tourism platform promoting Rwanda's tourism experiences.
 
- Advanced React development.
- Responsive web design.
- Frontend development best practices.
+[View Project](https://rwanda-eco-connect.workpeg.com/)
 
- Let's Connect
+ 4. Personal Portfolio
+A personal website showcasing my background, technical skills, and projects.
 
-- LinkedIn: [Add your LinkedIn profile URL]
-- GitHub: [Your GitHub profile URL]
+ 🎓 Education & Training
 
-I'm always open to learning, collaboration and opportunities in technology.
+- Bachelor of Business Information Communication Technology – Mount Kenya University.
+- She Can Code Bootcamp.
 
-Thank you for visiting my profile
+ 🌱 Currently Learning
+
+- Advanced React development
+- Responsive web design
+- Frontend development best practices
+
+ 🤝 Let's Connect
+
+- LinkedIn: Add your LinkedIn profile URL
+- GitHub: [Visit my GitHub profile](https://github.com/Jolie-Coder1)
+
+---
+
+⭐ Thank you for visiting my profile!
